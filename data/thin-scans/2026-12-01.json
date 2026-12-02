@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-01",
+  "market": "twse-listed-common",
+  "params": {
+    "ma_window": 20,
+    "ma_shift": 1,
+    "vol_ratio_threshold": 1.5,
+    "min_volume_lots": 10,
+    "max_volume_lots_exclusive": 300,
+    "condition": "vol_ratio > 1.5 且 close > open 且 10 張 <= 成交量 < 300 張(跟爆量掃描同公式,鎖定爆量掃描量下限濾掉的薄股票)"
+  },
+  "universe": 1088,
+  "evaluated": 1074,
+  "count": 9,
+  "rows": [
+    {
+      "stock_id": "6657",
+      "stock_name": "華安",
+      "vol_ratio": 2.36,
+      "change_pct": 3.11,
+      "close": 29.8,
+      "volume": 276958,
+      "ma20_volume": 117492,
+      "ma_state": "mixed"
+    },
+    {
+      "stock_id": "5288",
+      "stock_name": "豐祥-KY",
+      "vol_ratio": 2.24,
+      "change_pct": 3.51,
+      "close": 162.0,
+      "volume": 222260,
+      "ma20_volume": 99151,
+      "ma_state": "mixed"
+    },
+    {
+      "stock_id": "3018",
+      "stock_name": "隆銘綠能",
+      "vol_ratio": 2.03,
+      "change_pct": -0.13,
+      "close": 7.55,
+      "volume": 67256,
+      "ma20_volume": 33173,
+      "ma_state": "bear"
+    },
+    {
+      "stock_id": "4195",
+      "stock_name": "基米-創",
+      "vol_ratio": 2.03,
+      "change_pct": 8.93,
+      "close": 12.2,
+      "volume": 207110,
+      "ma20_volume": 101862,
+      "ma_state": "mixed"
+    },
+    {
+      "stock_id": "6931",
+      "stock_name": "青松健康",
+      "vol_ratio": 1.94,
+      "change_pct": 4.2,
+      "close": 37.2,
+      "volume": 153215,
+      "ma20_volume": 79094,
+      "ma_state": "mixed"
+    },
+    {
+      "stock_id": "2432",
+      "stock_name": "倚天酷碁-創",
+      "vol_ratio": 1.81,
+      "change_pct": 3.28,
+      "close": 28.3,
+      "volume": 77205,
+      "ma20_volume": 42695,
+      "ma_state": "mixed"
+    },
+    {
+      "stock_id": "9110",
+      "stock_name": "越南控-DR",
+      "vol_ratio": 1.81,
+      "change_pct": 0.0,
+      "close": 2.34,
+      "volume": 55000,
+      "ma20_volume": 30406,
+      "ma_state": "bear"
+    },
+    {
+      "stock_id": "6722",
+      "stock_name": "輝創",
+      "vol_ratio": 1.67,
+      "change_pct": 0.68,
+      "close": 29.7,
+      "volume": 68000,
+      "ma20_volume": 40744,
+      "ma_state": "mixed"
+    },
+    {
+      "stock_id": "7689",
+      "stock_name": "大鵬科CLMX",
+      "vol_ratio": 1.53,
+      "change_pct": 8.82,
+      "close": 129.5,
+      "volume": 209416,
+      "ma20_volume": 137256,
+      "ma_state": "bull"
+    }
+  ],
+  "generated_at": "2026-12-02T05:42:56Z"
+}
