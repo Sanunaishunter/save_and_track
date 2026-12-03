@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-03",
+  "market": "twse-listed-common",
+  "params": {
+    "ma_window": 20,
+    "ma_shift": 1,
+    "vol_ratio_threshold": 1.5,
+    "min_volume_lots": 10,
+    "max_volume_lots_exclusive": 300,
+    "condition": "vol_ratio > 1.5 且 close > open 且 10 張 <= 成交量 < 300 張(跟爆量掃描同公式,鎖定爆量掃描量下限濾掉的薄股票)"
+  },
+  "universe": 1088,
+  "evaluated": 1072,
+  "count": 4,
+  "rows": [
+    {
+      "stock_id": "7835",
+      "stock_name": "永悅健康-創",
+      "vol_ratio": 2.25,
+      "change_pct": 8.95,
+      "close": 14.0,
+      "volume": 110938,
+      "ma20_volume": 49355,
+      "ma_state": "mixed"
+    },
+    {
+      "stock_id": "6792",
+      "stock_name": "詠業",
+      "vol_ratio": 1.85,
+      "change_pct": 7.08,
+      "close": 49.9,
+      "volume": 147871,
+      "ma20_volume": 80095,
+      "ma_state": "mixed"
+    },
+    {
+      "stock_id": "6657",
+      "stock_name": "華安",
+      "vol_ratio": 1.74,
+      "change_pct": 4.26,
+      "close": 31.8,
+      "volume": 233447,
+      "ma20_volume": 133881,
+      "ma_state": "mixed"
+    },
+    {
+      "stock_id": "7768",
+      "stock_name": "頌勝科技",
+      "vol_ratio": 1.61,
+      "change_pct": 8.95,
+      "close": 213.0,
+      "volume": 180514,
+      "ma20_volume": 112402,
+      "ma_state": "mixed"
+    }
+  ],
+  "generated_at": "2026-12-03T10:09:45Z"
+}
