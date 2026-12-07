@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-07",
+  "market": "twse-listed-common",
+  "params": {
+    "ma_window": 20,
+    "ma_shift": 1,
+    "vol_ratio_threshold": 1.5,
+    "min_volume_lots": 10,
+    "max_volume_lots_exclusive": 300,
+    "condition": "vol_ratio > 1.5 且 close > open 且 10 張 <= 成交量 < 300 張(跟爆量掃描同公式,鎖定爆量掃描量下限濾掉的薄股票)"
+  },
+  "universe": 1088,
+  "evaluated": 1069,
+  "count": 2,
+  "rows": [
+    {
+      "stock_id": "9110",
+      "stock_name": "越南控-DR",
+      "vol_ratio": 3.31,
+      "change_pct": -5.68,
+      "close": 2.16,
+      "volume": 132000,
+      "ma20_volume": 39855,
+      "ma_state": "bear"
+    },
+    {
+      "stock_id": "6988",
+      "stock_name": "威力暘-創",
+      "vol_ratio": 1.52,
+      "change_pct": 0.0,
+      "close": 10.9,
+      "volume": 72000,
+      "ma20_volume": 47420,
+      "ma_state": "mixed"
+    }
+  ],
+  "generated_at": "2026-12-07T21:48:19Z"
+}
