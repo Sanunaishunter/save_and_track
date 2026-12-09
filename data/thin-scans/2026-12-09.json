@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-09",
+  "market": "twse-listed-common",
+  "params": {
+    "ma_window": 20,
+    "ma_shift": 1,
+    "vol_ratio_threshold": 1.5,
+    "min_volume_lots": 10,
+    "max_volume_lots_exclusive": 300,
+    "condition": "vol_ratio > 1.5 且 close > open 且 10 張 <= 成交量 < 300 張(跟爆量掃描同公式,鎖定爆量掃描量下限濾掉的薄股票)"
+  },
+  "universe": 1086,
+  "evaluated": 1061,
+  "count": 6,
+  "rows": [
+    {
+      "stock_id": "4148",
+      "stock_name": "全宇生技-KY",
+      "vol_ratio": 2.45,
+      "change_pct": -0.3,
+      "close": 33.75,
+      "volume": 206133,
+      "ma20_volume": 83968,
+      "ma_state": "mixed"
+    },
+    {
+      "stock_id": "1414",
+      "stock_name": "東和",
+      "vol_ratio": 2.12,
+      "change_pct": 1.18,
+      "close": 17.2,
+      "volume": 297155,
+      "ma20_volume": 140283,
+      "ma_state": "bull"
+    },
+    {
+      "stock_id": "6988",
+      "stock_name": "威力暘-創",
+      "vol_ratio": 1.74,
+      "change_pct": 0.0,
+      "close": 10.85,
+      "volume": 86020,
+      "ma20_volume": 49394,
+      "ma_state": "mixed"
+    },
+    {
+      "stock_id": "3164",
+      "stock_name": "景岳",
+      "vol_ratio": 1.73,
+      "change_pct": -1.48,
+      "close": 16.65,
+      "volume": 45401,
+      "ma20_volume": 26232,
+      "ma_state": "mixed"
+    },
+    {
+      "stock_id": "4133",
+      "stock_name": "亞諾法",
+      "vol_ratio": 1.7,
+      "change_pct": 5.03,
+      "close": 18.8,
+      "volume": 119418,
+      "ma20_volume": 70133,
+      "ma_state": "mixed"
+    },
+    {
+      "stock_id": "7867",
+      "stock_name": "特力屋",
+      "vol_ratio": 1.52,
+      "change_pct": 0.58,
+      "close": 43.25,
+      "volume": 206210,
+      "ma20_volume": 135318,
+      "ma_state": "mixed"
+    }
+  ],
+  "generated_at": "2026-12-09T23:23:32Z"
+}

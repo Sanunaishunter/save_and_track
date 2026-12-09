@@ -1,0 +1,1489 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T23:27:29Z",
+  "source": "finmind",
+  "thresholds": {
+    "MARGIN_CHANGE_HIGH": 20,
+    "MARGIN_CHANGE_WARN": 15,
+    "MARGIN_CHANGE_NOTICE": 10,
+    "PBR_HIGH": 2.5,
+    "PBR_REAL_RALLY_MAX": 2.0,
+    "PBR_MID": 1.5,
+    "SHORT_MARGIN_BULL": 5,
+    "FOREIGN_CONSECUTIVE": 3,
+    "MARGIN_CONSECUTIVE": 3,
+    "REAL_RALLY_PASS": 60,
+    "FAKE_RALLY_PASS": 60,
+    "REAL_RALLY_REQUIRES_FOREIGN": true,
+    "REAL_RALLY_REQUIRES_MARGIN": true,
+    "FOREIGN_CONSECUTIVE_LOOSE": 2,
+    "MARGIN_CONSECUTIVE_LOOSE": 2,
+    "PBR_LOOSE_HIGH": 2.0,
+    "REAL_RALLY_LOOSE_PASS": 60,
+    "FAKE_RALLY_LOOSE_PASS": 60,
+    "PBR_CRASH_CHEAP": 1.2,
+    "MARGIN_DROP_PANIC": -15,
+    "REAL_CRASH_PASS": 60,
+    "FAKE_CRASH_PASS": 60,
+    "REAL_CRASH_REQUIRES_FOREIGN": true
+  },
+  "source_list": "scan",
+  "scan_date": "2026-12-09",
+  "market_totals": {
+    "foreign_buy": 71541285,
+    "foreign_sell": 276701862,
+    "trust_buy": 43989604,
+    "trust_sell": 31710090
+  },
+  "watchlist_count": 24,
+  "scored_count": 24,
+  "failures": [],
+  "rows": [
+    {
+      "stock_id": "7823",
+      "stock_name": "奧義賽博-KY創",
+      "fomo_score": 80,
+      "is_real_rally": false,
+      "real_rally_score": 10,
+      "is_fake_rally": true,
+      "fake_rally_score": 70,
+      "is_conflict": false,
+      "is_real_rally_loose": false,
+      "real_rally_loose_score": 0,
+      "is_fake_rally_loose": false,
+      "fake_rally_loose_score": 50,
+      "is_conflict_loose": false,
+      "is_divergence": false,
+      "divergence_reason": "",
+      "foreign_note": "外資連賣 4 天,總共 426 張,約 $3313 萬,佔該股成交量 2.1%、佔全市場外資賣超 0.0%,注意長線變化",
+      "trust_note": null,
+      "metrics": {
+        "pbr": 5.71,
+        "per": null,
+        "margin_change_5d_pct": 742.86,
+        "short_margin_ratio": 0.0,
+        "foreign_net": -11000.0,
+        "foreign_consecutive_buy_days": 0,
+        "margin_consecutive_buy_days": 1,
+        "trust_net": 0.0,
+        "foreign_streak_days": 4,
+        "foreign_streak_direction": "sell",
+        "foreign_streak_shares": -425873.0,
+        "foreign_streak_amount": -33128263.4,
+        "foreign_pct_of_volume": 2.05,
+        "foreign_pct_of_market": 0.0,
+        "trust_amount": 0.0,
+        "trust_pct_of_volume": 0.0,
+        "trust_pct_of_market": 0.0,
+        "vol_ratio": 2.82,
+        "close": 72.5,
+        "volume": 536455.0,
+        "prev_volume": 287034.0
+      },
+      "reasons": {
+        "fomo": [
+          "融資5日增幅 742.9%(>20%)",
+          "PBR 5.71(>2.5)",
+          "券資比 0.0%(<5%)",
+          "外資賣超(11,000 股)"
+        ],
+        "real_rally": [
+          "券資比 0.0%(<5%,空方壓力低)"
+        ],
+        "fake_rally": [
+          "融資5日增幅 742.9%(>15%,散戶追價明顯)",
+          "外資賣超或中性(11,000 股)",
+          "PBR 5.71(>2.5,評價偏高)"
+        ],
+        "real_rally_loose": [],
+        "fake_rally_loose": [
+          "融資5日增幅 742.9%(>10%,散戶追價明顯,寬鬆版)",
+          "PBR 5.71(>2.0,評價偏高,寬鬆版)"
+        ]
+      },
+      "missing": []
+    },
+    {
+      "stock_id": "2464",
+      "stock_name": "盟立",
+      "fomo_score": 80,
+      "is_real_rally": false,
+      "real_rally_score": 10,
+      "is_fake_rally": true,
+      "fake_rally_score": 70,
+      "is_conflict": false,
+      "is_real_rally_loose": false,
+      "real_rally_loose_score": 0,
+      "is_fake_rally_loose": false,
+      "fake_rally_loose_score": 50,
+      "is_conflict_loose": false,
+      "is_divergence": true,
+      "divergence_reason": "外資賣超 1,775,470 股、投信買進 220,000 股,方向背離,可能是投信短打",
+      "foreign_note": "外資連賣 2 天,總共 3,201 張,約 $5.4 億,佔該股成交量 11.0%、佔全市場外資賣超 0.6%,注意長線變化",
+      "trust_note": "此股投信買進 220 張,約 $3773 萬,佔該股成交量 1.4%、佔全市場投信買超 0.5%,注意可能是短打",
+      "metrics": {
+        "pbr": 4.92,
+        "per": 56.23,
+        "margin_change_5d_pct": 37.97,
+        "short_margin_ratio": 3.68,
+        "foreign_net": -1775470.0,
+        "foreign_consecutive_buy_days": 0,
+        "margin_consecutive_buy_days": 1,
+        "trust_net": 220000.0,
+        "foreign_streak_days": 2,
+        "foreign_streak_direction": "sell",
+        "foreign_streak_shares": -3200973.0,
+        "foreign_streak_amount": -544690360.5,
+        "foreign_pct_of_volume": 11.03,
+        "foreign_pct_of_market": 0.64,
+        "trust_amount": 37730000.0,
+        "trust_pct_of_volume": 1.37,
+        "trust_pct_of_market": 0.5,
+        "vol_ratio": 1.77,
+        "close": 171.5,
+        "volume": 16095930.0,
+        "prev_volume": 12098616.0
+      },
+      "reasons": {
+        "fomo": [
+          "融資5日增幅 38.0%(>20%)",
+          "PBR 4.92(>2.5)",
+          "券資比 3.7%(<5%)",
+          "外資賣超(1,775,470 股)"
+        ],
+        "real_rally": [
+          "券資比 3.7%(<5%,空方壓力低)"
+        ],
+        "fake_rally": [
+          "融資5日增幅 38.0%(>15%,散戶追價明顯)",
+          "外資賣超或中性(1,775,470 股)",
+          "PBR 4.92(>2.5,評價偏高)"
+        ],
+        "real_rally_loose": [],
+        "fake_rally_loose": [
+          "融資5日增幅 38.0%(>10%,散戶追價明顯,寬鬆版)",
+          "PBR 4.92(>2.0,評價偏高,寬鬆版)"
+        ]
+      },
+      "missing": []
+    },
+    {
+      "stock_id": "2395",
+      "stock_name": "研華",
+      "fomo_score": 70,
+      "is_real_rally": false,
+      "real_rally_score": 10,
+      "is_fake_rally": true,
+      "fake_rally_score": 70,
+      "is_conflict": false,
+      "is_real_rally_loose": false,
+      "real_rally_loose_score": 20,
+      "is_fake_rally_loose": false,
+      "fake_rally_loose_score": 50,
+      "is_conflict_loose": false,
+      "is_divergence": true,
+      "divergence_reason": "外資賣超 1,424,595 股、投信買進 780,002 股,方向背離,可能是投信短打",
+      "foreign_note": "外資連賣 3 天,總共 2,271 張,約 $15.0 億,佔該股成交量 22.2%、佔全市場外資賣超 0.5%,注意長線變化",
+      "trust_note": "此股投信買進 780 張,約 $5.2 億,佔該股成交量 12.1%、佔全市場投信買超 1.8%,注意可能是短打",
+      "metrics": {
+        "pbr": 9.34,
+        "per": 34.08,
+        "margin_change_5d_pct": 15.96,
+        "short_margin_ratio": 2.46,
+        "foreign_net": -1424595.0,
+        "foreign_consecutive_buy_days": 0,
+        "margin_consecutive_buy_days": 2,
+        "trust_net": 780002.0,
+        "foreign_streak_days": 3,
+        "foreign_streak_direction": "sell",
+        "foreign_streak_shares": -2271116.0,
+        "foreign_streak_amount": -1499926367.0,
+        "foreign_pct_of_volume": 22.18,
+        "foreign_pct_of_market": 0.51,
+        "trust_amount": 524941346.0,
+        "trust_pct_of_volume": 12.14,
+        "trust_pct_of_market": 1.77,
+        "vol_ratio": 2.64,
+        "close": 673.0,
+        "volume": 6424185.0,
+        "prev_volume": 3751618.0
+      },
+      "reasons": {
+        "fomo": [
+          "融資5日增幅 16.0%(15~20%)",
+          "PBR 9.34(>2.5)",
+          "券資比 2.5%(<5%)",
+          "外資賣超(1,424,595 股)"
+        ],
+        "real_rally": [
+          "券資比 2.5%(<5%,空方壓力低)"
+        ],
+        "fake_rally": [
+          "融資5日增幅 16.0%(>15%,散戶追價明顯)",
+          "外資賣超或中性(1,424,595 股)",
+          "PBR 9.34(>2.5,評價偏高)"
+        ],
+        "real_rally_loose": [
+          "融資連續買超 2 天(≥2,散戶跟著進場,寬鬆版)"
+        ],
+        "fake_rally_loose": [
+          "融資5日增幅 16.0%(>10%,散戶追價明顯,寬鬆版)",
+          "PBR 9.34(>2.0,評價偏高,寬鬆版)"
+        ]
+      },
+      "missing": []
+    },
+    {
+      "stock_id": "7765",
+      "stock_name": "中華資安",
+      "fomo_score": 70,
+      "is_real_rally": false,
+      "real_rally_score": 0,
+      "is_fake_rally": true,
+      "fake_rally_score": 70,
+      "is_conflict": false,
+      "is_real_rally_loose": false,
+      "real_rally_loose_score": 0,
+      "is_fake_rally_loose": false,
+      "fake_rally_loose_score": 50,
+      "is_conflict_loose": false,
+      "is_divergence": false,
+      "divergence_reason": "",
+      "foreign_note": "外資連賣 1 天,總共 373 張,約 $1.5 億,佔該股成交量 4.3%、佔全市場外資賣超 0.1%,注意長線變化",
+      "trust_note": null,
+      "metrics": {
+        "pbr": 7.9,
+        "per": 33.58,
+        "margin_change_5d_pct": 42.68,
+        "short_margin_ratio": 7.32,
+        "foreign_net": -372738.0,
+        "foreign_consecutive_buy_days": 0,
+        "margin_consecutive_buy_days": 1,
+        "trust_net": 0.0,
+        "foreign_streak_days": 1,
+        "foreign_streak_direction": "sell",
+        "foreign_streak_shares": -372738.0,
+        "foreign_streak_amount": -146299665.0,
+        "foreign_pct_of_volume": 4.27,
+        "foreign_pct_of_market": 0.13,
+        "trust_amount": 0.0,
+        "trust_pct_of_volume": 0.0,
+        "trust_pct_of_market": 0.0,
+        "vol_ratio": 1.87,
+        "close": 392.5,
+        "volume": 8723620.0,
+        "prev_volume": 6553458.0
+      },
+      "reasons": {
+        "fomo": [
+          "融資5日增幅 42.7%(>20%)",
+          "PBR 7.90(>2.5)",
+          "外資賣超(372,738 股)"
+        ],
+        "real_rally": [],
+        "fake_rally": [
+          "融資5日增幅 42.7%(>15%,散戶追價明顯)",
+          "外資賣超或中性(372,738 股)",
+          "PBR 7.90(>2.5,評價偏高)"
+        ],
+        "real_rally_loose": [],
+        "fake_rally_loose": [
+          "融資5日增幅 42.7%(>10%,散戶追價明顯,寬鬆版)",
+          "PBR 7.90(>2.0,評價偏高,寬鬆版)"
+        ]
+      },
+      "missing": []
+    },
+    {
+      "stock_id": "3055",
+      "stock_name": "蔚華科",
+      "fomo_score": 40,
+      "is_real_rally": false,
+      "real_rally_score": 10,
+      "is_fake_rally": false,
+      "fake_rally_score": 40,
+      "is_conflict": false,
+      "is_real_rally_loose": false,
+      "real_rally_loose_score": 20,
+      "is_fake_rally_loose": false,
+      "fake_rally_loose_score": 20,
+      "is_conflict_loose": false,
+      "is_divergence": false,
+      "divergence_reason": "",
+      "foreign_note": "外資連賣 2 天,總共 407 張,約 $5034 萬,佔該股成交量 10.9%、佔全市場外資賣超 0.1%,注意長線變化",
+      "trust_note": null,
+      "metrics": {
+        "pbr": 8.23,
+        "per": null,
+        "margin_change_5d_pct": 3.26,
+        "short_margin_ratio": 0.74,
+        "foreign_net": -287826.0,
+        "foreign_consecutive_buy_days": 0,
+        "margin_consecutive_buy_days": 2,
+        "trust_net": 0.0,
+        "foreign_streak_days": 2,
+        "foreign_streak_direction": "sell",
+        "foreign_streak_shares": -406671.0,
+        "foreign_streak_amount": -50342713.5,
+        "foreign_pct_of_volume": 10.9,
+        "foreign_pct_of_market": 0.1,
+        "trust_amount": 0.0,
+        "trust_pct_of_volume": 0.0,
+        "trust_pct_of_market": 0.0,
+        "vol_ratio": 2.01,
+        "close": 123.5,
+        "volume": 2639813.0,
+        "prev_volume": 1185989.0
+      },
+      "reasons": {
+        "fomo": [
+          "PBR 8.23(>2.5)",
+          "券資比 0.7%(<5%)",
+          "外資賣超(287,826 股)"
+        ],
+        "real_rally": [
+          "券資比 0.7%(<5%,空方壓力低)"
+        ],
+        "fake_rally": [
+          "外資賣超或中性(287,826 股)",
+          "PBR 8.23(>2.5,評價偏高)"
+        ],
+        "real_rally_loose": [
+          "融資連續買超 2 天(≥2,散戶跟著進場,寬鬆版)"
+        ],
+        "fake_rally_loose": [
+          "PBR 8.23(>2.0,評價偏高,寬鬆版)"
+        ]
+      },
+      "missing": []
+    },
+    {
+      "stock_id": "6426",
+      "stock_name": "統新",
+      "fomo_score": 40,
+      "is_real_rally": false,
+      "real_rally_score": 10,
+      "is_fake_rally": false,
+      "fake_rally_score": 40,
+      "is_conflict": false,
+      "is_real_rally_loose": false,
+      "real_rally_loose_score": 20,
+      "is_fake_rally_loose": false,
+      "fake_rally_loose_score": 20,
+      "is_conflict_loose": false,
+      "is_divergence": false,
+      "divergence_reason": "",
+      "foreign_note": "外資連賣 2 天,總共 242 張,約 $6323 萬,佔該股成交量 0.9%、佔全市場外資賣超 0.0%,注意長線變化",
+      "trust_note": null,
+      "metrics": {
+        "pbr": 9.72,
+        "per": 51.13,
+        "margin_change_5d_pct": 6.5,
+        "short_margin_ratio": 0.91,
+        "foreign_net": -26000.0,
+        "foreign_consecutive_buy_days": 0,
+        "margin_consecutive_buy_days": 2,
+        "trust_net": 0.0,
+        "foreign_streak_days": 2,
+        "foreign_streak_direction": "sell",
+        "foreign_streak_shares": -242000.0,
+        "foreign_streak_amount": -63232000.0,
+        "foreign_pct_of_volume": 0.93,
+        "foreign_pct_of_market": 0.01,
+        "trust_amount": 0.0,
+        "trust_pct_of_volume": 0.0,
+        "trust_pct_of_market": 0.0,
+        "vol_ratio": 1.75,
+        "close": 272.0,
+        "volume": 2789396.0,
+        "prev_volume": 1909400.0
+      },
+      "reasons": {
+        "fomo": [
+          "PBR 9.72(>2.5)",
+          "券資比 0.9%(<5%)",
+          "外資賣超(26,000 股)"
+        ],
+        "real_rally": [
+          "券資比 0.9%(<5%,空方壓力低)"
+        ],
+        "fake_rally": [
+          "外資賣超或中性(26,000 股)",
+          "PBR 9.72(>2.5,評價偏高)"
+        ],
+        "real_rally_loose": [
+          "融資連續買超 2 天(≥2,散戶跟著進場,寬鬆版)"
+        ],
+        "fake_rally_loose": [
+          "PBR 9.72(>2.0,評價偏高,寬鬆版)"
+        ]
+      },
+      "missing": []
+    },
+    {
+      "stock_id": "2345",
+      "stock_name": "智邦",
+      "fomo_score": 40,
+      "is_real_rally": false,
+      "real_rally_score": 10,
+      "is_fake_rally": false,
+      "fake_rally_score": 40,
+      "is_conflict": false,
+      "is_real_rally_loose": false,
+      "real_rally_loose_score": 0,
+      "is_fake_rally_loose": false,
+      "fake_rally_loose_score": 20,
+      "is_conflict_loose": false,
+      "is_divergence": true,
+      "divergence_reason": "外資賣超 2,836,193 股、投信買進 2,623,000 股,方向背離,可能是投信短打",
+      "foreign_note": "外資連賣 2 天,總共 2,920 張,約 $48.3 億,佔該股成交量 29.4%、佔全市場外資賣超 1.0%,注意長線變化",
+      "trust_note": "此股投信買進 2,623 張,約 $43.5 億,佔該股成交量 27.2%、佔全市場投信買超 6.0%,注意可能是短打",
+      "metrics": {
+        "pbr": 11.31,
+        "per": 22.73,
+        "margin_change_5d_pct": -32.71,
+        "short_margin_ratio": 4.56,
+        "foreign_net": -2836193.0,
+        "foreign_consecutive_buy_days": 0,
+        "margin_consecutive_buy_days": 0,
+        "trust_net": 2623000.0,
+        "foreign_streak_days": 2,
+        "foreign_streak_direction": "sell",
+        "foreign_streak_shares": -2919854.0,
+        "foreign_streak_amount": -4834408490.0,
+        "foreign_pct_of_volume": 29.37,
+        "foreign_pct_of_market": 1.02,
+        "trust_amount": 4354180000.0,
+        "trust_pct_of_volume": 27.16,
+        "trust_pct_of_market": 5.96,
+        "vol_ratio": 1.66,
+        "close": 1660.0,
+        "volume": 9657024.0,
+        "prev_volume": 3685031.0
+      },
+      "reasons": {
+        "fomo": [
+          "PBR 11.31(>2.5)",
+          "券資比 4.6%(<5%)",
+          "外資賣超(2,836,193 股)"
+        ],
+        "real_rally": [
+          "券資比 4.6%(<5%,空方壓力低)"
+        ],
+        "fake_rally": [
+          "外資賣超或中性(2,836,193 股)",
+          "PBR 11.31(>2.5,評價偏高)"
+        ],
+        "real_rally_loose": [],
+        "fake_rally_loose": [
+          "PBR 11.31(>2.0,評價偏高,寬鬆版)"
+        ]
+      },
+      "missing": []
+    },
+    {
+      "stock_id": "9958",
+      "stock_name": "世紀鋼",
+      "fomo_score": 40,
+      "is_real_rally": false,
+      "real_rally_score": 30,
+      "is_fake_rally": false,
+      "fake_rally_score": 20,
+      "is_conflict": false,
+      "is_real_rally_loose": false,
+      "real_rally_loose_score": 0,
+      "is_fake_rally_loose": false,
+      "fake_rally_loose_score": 30,
+      "is_conflict_loose": false,
+      "is_divergence": true,
+      "divergence_reason": "外資賣超 640,310 股、投信買進 372,000 股,方向背離,可能是投信短打",
+      "foreign_note": "外資連賣 4 天,總共 2,604 張,約 $1.5 億,佔該股成交量 18.4%、佔全市場外資賣超 0.2%,注意長線變化",
+      "trust_note": "此股投信買進 372 張,約 $2206 萬,佔該股成交量 10.7%、佔全市場投信買超 0.8%,注意可能是短打",
+      "metrics": {
+        "pbr": 1.15,
+        "per": 9.4,
+        "margin_change_5d_pct": 13.4,
+        "short_margin_ratio": 0.3,
+        "foreign_net": -640310.0,
+        "foreign_consecutive_buy_days": 0,
+        "margin_consecutive_buy_days": 1,
+        "trust_net": 372000.0,
+        "foreign_streak_days": 4,
+        "foreign_streak_direction": "sell",
+        "foreign_streak_shares": -2603842.0,
+        "foreign_streak_amount": -149662285.6,
+        "foreign_pct_of_volume": 18.37,
+        "foreign_pct_of_market": 0.23,
+        "trust_amount": 22059600.0,
+        "trust_pct_of_volume": 10.67,
+        "trust_pct_of_market": 0.85,
+        "vol_ratio": 1.56,
+        "close": 59.3,
+        "volume": 3484798.0,
+        "prev_volume": 1246039.0
+      },
+      "reasons": {
+        "fomo": [
+          "融資5日增幅 13.4%(10~15%)",
+          "券資比 0.3%(<5%)",
+          "外資賣超(640,310 股)"
+        ],
+        "real_rally": [
+          "券資比 0.3%(<5%,空方壓力低)",
+          "PBR 1.15(<2.0,評價未偏高)"
+        ],
+        "fake_rally": [
+          "外資賣超或中性(640,310 股)"
+        ],
+        "real_rally_loose": [],
+        "fake_rally_loose": [
+          "融資5日增幅 13.4%(>10%,散戶追價明顯,寬鬆版)"
+        ]
+      },
+      "missing": []
+    },
+    {
+      "stock_id": "2374",
+      "stock_name": "佳能",
+      "fomo_score": 30,
+      "is_real_rally": false,
+      "real_rally_score": 30,
+      "is_fake_rally": false,
+      "fake_rally_score": 20,
+      "is_conflict": false,
+      "is_real_rally_loose": false,
+      "real_rally_loose_score": 0,
+      "is_fake_rally_loose": false,
+      "fake_rally_loose_score": 0,
+      "is_conflict_loose": false,
+      "is_divergence": false,
+      "divergence_reason": "",
+      "foreign_note": "外資連賣 1 天,總共 731 張,約 $3743 萬,佔該股成交量 6.4%、佔全市場外資賣超 0.3%,注意長線變化",
+      "trust_note": null,
+      "metrics": {
+        "pbr": 1.88,
+        "per": 15.1,
+        "margin_change_5d_pct": 6.97,
+        "short_margin_ratio": 1.42,
+        "foreign_net": -730971.0,
+        "foreign_consecutive_buy_days": 0,
+        "margin_consecutive_buy_days": 1,
+        "trust_net": 0.0,
+        "foreign_streak_days": 1,
+        "foreign_streak_direction": "sell",
+        "foreign_streak_shares": -730971.0,
+        "foreign_streak_amount": -37425715.2,
+        "foreign_pct_of_volume": 6.43,
+        "foreign_pct_of_market": 0.26,
+        "trust_amount": 0.0,
+        "trust_pct_of_volume": 0.0,
+        "trust_pct_of_market": 0.0,
+        "vol_ratio": 5.15,
+        "close": 51.2,
+        "volume": 11372214.0,
+        "prev_volume": 1645996.0
+      },
+      "reasons": {
+        "fomo": [
+          "PBR 1.88(1.5~2.5)",
+          "券資比 1.4%(<5%)",
+          "外資賣超(730,971 股)"
+        ],
+        "real_rally": [
+          "券資比 1.4%(<5%,空方壓力低)",
+          "PBR 1.88(<2.0,評價未偏高)"
+        ],
+        "fake_rally": [
+          "外資賣超或中性(730,971 股)"
+        ],
+        "real_rally_loose": [],
+        "fake_rally_loose": []
+      },
+      "missing": []
+    },
+    {
+      "stock_id": "6957",
+      "stock_name": "裕慶-KY",
+      "fomo_score": 30,
+      "is_real_rally": false,
+      "real_rally_score": 50,
+      "is_fake_rally": false,
+      "fake_rally_score": 20,
+      "is_conflict": false,
+      "is_real_rally_loose": false,
+      "real_rally_loose_score": 40,
+      "is_fake_rally_loose": false,
+      "fake_rally_loose_score": 20,
+      "is_conflict_loose": false,
+      "is_divergence": false,
+      "divergence_reason": "",
+      "foreign_note": "外資連買 3 天,總共 362 張,約 $1.8 億,佔該股成交量 15.7%、佔全市場外資買超 0.3%,注意長線變化",
+      "trust_note": null,
+      "metrics": {
+        "pbr": 10.96,
+        "per": 57.14,
+        "margin_change_5d_pct": 2.65,
+        "short_margin_ratio": 3.3,
+        "foreign_net": 241005.0,
+        "foreign_consecutive_buy_days": 3,
+        "margin_consecutive_buy_days": 1,
+        "trust_net": 0.0,
+        "foreign_streak_days": 3,
+        "foreign_streak_direction": "buy",
+        "foreign_streak_shares": 361883.0,
+        "foreign_streak_amount": 184775604.0,
+        "foreign_pct_of_volume": 15.7,
+        "foreign_pct_of_market": 0.34,
+        "trust_amount": 0.0,
+        "trust_pct_of_volume": 0.0,
+        "trust_pct_of_market": 0.0,
+        "vol_ratio": 3.18,
+        "close": 528.0,
+        "volume": 1534972.0,
+        "prev_volume": 725706.0
+      },
+      "reasons": {
+        "fomo": [
+          "PBR 10.96(>2.5)",
+          "券資比 3.3%(<5%)"
+        ],
+        "real_rally": [
+          "外資連續買超 3 天(≥3)",
+          "券資比 3.3%(<5%,空方壓力低)"
+        ],
+        "fake_rally": [
+          "PBR 10.96(>2.5,評價偏高)"
+        ],
+        "real_rally_loose": [
+          "外資連續買超 3 天(≥2,寬鬆版)"
+        ],
+        "fake_rally_loose": [
+          "PBR 10.96(>2.0,評價偏高,寬鬆版)"
+        ]
+      },
+      "missing": []
+    },
+    {
+      "stock_id": "6919",
+      "stock_name": "康霈*",
+      "fomo_score": 30,
+      "is_real_rally": false,
+      "real_rally_score": 0,
+      "is_fake_rally": false,
+      "fake_rally_score": 40,
+      "is_conflict": false,
+      "is_real_rally_loose": false,
+      "real_rally_loose_score": 0,
+      "is_fake_rally_loose": false,
+      "fake_rally_loose_score": 20,
+      "is_conflict_loose": false,
+      "is_divergence": false,
+      "divergence_reason": "",
+      "foreign_note": "外資連賣 1 天,總共 855 張,約 $6847 萬,佔該股成交量 4.5%、佔全市場外資賣超 0.3%,注意長線變化",
+      "trust_note": null,
+      "metrics": {
+        "pbr": 14.23,
+        "per": null,
+        "margin_change_5d_pct": null,
+        "short_margin_ratio": null,
+        "foreign_net": -854759.0,
+        "foreign_consecutive_buy_days": 0,
+        "margin_consecutive_buy_days": 0,
+        "trust_net": 0.0,
+        "foreign_streak_days": 1,
+        "foreign_streak_direction": "sell",
+        "foreign_streak_shares": -854759.0,
+        "foreign_streak_amount": -68466195.89999999,
+        "foreign_pct_of_volume": 4.49,
+        "foreign_pct_of_market": 0.31,
+        "trust_amount": 0.0,
+        "trust_pct_of_volume": 0.0,
+        "trust_pct_of_market": 0.0,
+        "vol_ratio": 2.34,
+        "close": 80.1,
+        "volume": 19026026.0,
+        "prev_volume": 11600184.0
+      },
+      "reasons": {
+        "fomo": [
+          "PBR 14.23(>2.5)",
+          "外資賣超(854,759 股)"
+        ],
+        "real_rally": [],
+        "fake_rally": [
+          "外資賣超或中性(854,759 股)",
+          "PBR 14.23(>2.5,評價偏高)"
+        ],
+        "real_rally_loose": [],
+        "fake_rally_loose": [
+          "PBR 14.23(>2.0,評價偏高,寬鬆版)"
+        ]
+      },
+      "missing": [
+        "券資比",
+        "融資5日增幅"
+      ]
+    },
+    {
+      "stock_id": "6117",
+      "stock_name": "迎廣",
+      "fomo_score": 30,
+      "is_real_rally": false,
+      "real_rally_score": 10,
+      "is_fake_rally": false,
+      "fake_rally_score": 20,
+      "is_conflict": false,
+      "is_real_rally_loose": false,
+      "real_rally_loose_score": 0,
+      "is_fake_rally_loose": false,
+      "fake_rally_loose_score": 20,
+      "is_conflict_loose": false,
+      "is_divergence": true,
+      "divergence_reason": "外資賣超 63,565 股、投信買進 135,000 股,方向背離,可能是投信短打",
+      "foreign_note": "外資連賣 5 天,總共 314 張,約 $1902 萬,佔該股成交量 11.3%、佔全市場外資賣超 0.0%,注意長線變化",
+      "trust_note": "此股投信買進 135 張,約 $850 萬,佔該股成交量 24.0%、佔全市場投信買超 0.3%,注意可能是短打",
+      "metrics": {
+        "pbr": 2.44,
+        "per": 13.21,
+        "margin_change_5d_pct": -2.64,
+        "short_margin_ratio": 0.71,
+        "foreign_net": -63565.0,
+        "foreign_consecutive_buy_days": 0,
+        "margin_consecutive_buy_days": 0,
+        "trust_net": 135000.0,
+        "foreign_streak_days": 5,
+        "foreign_streak_direction": "sell",
+        "foreign_streak_shares": -313535.0,
+        "foreign_streak_amount": -19021092.0,
+        "foreign_pct_of_volume": 11.29,
+        "foreign_pct_of_market": 0.02,
+        "trust_amount": 8505000.0,
+        "trust_pct_of_volume": 23.98,
+        "trust_pct_of_market": 0.31,
+        "vol_ratio": 2.04,
+        "close": 63.0,
+        "volume": 562893.0,
+        "prev_volume": 506103.0
+      },
+      "reasons": {
+        "fomo": [
+          "PBR 2.44(1.5~2.5)",
+          "券資比 0.7%(<5%)",
+          "外資賣超(63,565 股)"
+        ],
+        "real_rally": [
+          "券資比 0.7%(<5%,空方壓力低)"
+        ],
+        "fake_rally": [
+          "外資賣超或中性(63,565 股)"
+        ],
+        "real_rally_loose": [],
+        "fake_rally_loose": [
+          "PBR 2.44(>2.0,評價偏高,寬鬆版)"
+        ]
+      },
+      "missing": []
+    },
+    {
+      "stock_id": "4585",
+      "stock_name": "達明",
+      "fomo_score": 30,
+      "is_real_rally": false,
+      "real_rally_score": 0,
+      "is_fake_rally": false,
+      "fake_rally_score": 40,
+      "is_conflict": false,
+      "is_real_rally_loose": false,
+      "real_rally_loose_score": 20,
+      "is_fake_rally_loose": false,
+      "fake_rally_loose_score": 20,
+      "is_conflict_loose": false,
+      "is_divergence": false,
+      "divergence_reason": "",
+      "foreign_note": "外資連賣 2 天,總共 19 張,約 $421 萬,佔該股成交量 5.2%、佔全市場外資賣超 0.0%,注意長線變化",
+      "trust_note": null,
+      "metrics": {
+        "pbr": 3.23,
+        "per": 67.91,
+        "margin_change_5d_pct": 6.39,
+        "short_margin_ratio": 12.98,
+        "foreign_net": -17707.0,
+        "foreign_consecutive_buy_days": 0,
+        "margin_consecutive_buy_days": 2,
+        "trust_net": 0.0,
+        "foreign_streak_days": 2,
+        "foreign_streak_direction": "sell",
+        "foreign_streak_shares": -19419.0,
+        "foreign_streak_amount": -4212798.0,
+        "foreign_pct_of_volume": 5.21,
+        "foreign_pct_of_market": 0.01,
+        "trust_amount": 0.0,
+        "trust_pct_of_volume": 0.0,
+        "trust_pct_of_market": 0.0,
+        "vol_ratio": 1.67,
+        "close": 218.0,
+        "volume": 340065.0,
+        "prev_volume": 143353.0
+      },
+      "reasons": {
+        "fomo": [
+          "PBR 3.23(>2.5)",
+          "外資賣超(17,707 股)"
+        ],
+        "real_rally": [],
+        "fake_rally": [
+          "外資賣超或中性(17,707 股)",
+          "PBR 3.23(>2.5,評價偏高)"
+        ],
+        "real_rally_loose": [
+          "融資連續買超 2 天(≥2,散戶跟著進場,寬鬆版)"
+        ],
+        "fake_rally_loose": [
+          "PBR 3.23(>2.0,評價偏高,寬鬆版)"
+        ]
+      },
+      "missing": []
+    },
+    {
+      "stock_id": "8488",
+      "stock_name": "吉源-KY",
+      "fomo_score": 20,
+      "is_real_rally": false,
+      "real_rally_score": 30,
+      "is_fake_rally": false,
+      "fake_rally_score": 20,
+      "is_conflict": false,
+      "is_real_rally_loose": false,
+      "real_rally_loose_score": 0,
+      "is_fake_rally_loose": false,
+      "fake_rally_loose_score": 0,
+      "is_conflict_loose": false,
+      "is_divergence": false,
+      "divergence_reason": "",
+      "foreign_note": "外資連賣 1 天,總共 1,100 張,約 $812 萬,佔該股成交量 94.8%、佔全市場外資賣超 0.4%,注意長線變化",
+      "trust_note": null,
+      "metrics": {
+        "pbr": 0.22,
+        "per": null,
+        "margin_change_5d_pct": -4.35,
+        "short_margin_ratio": 0.0,
+        "foreign_net": -1099715.0,
+        "foreign_consecutive_buy_days": 0,
+        "margin_consecutive_buy_days": 0,
+        "trust_net": 0.0,
+        "foreign_streak_days": 1,
+        "foreign_streak_direction": "sell",
+        "foreign_streak_shares": -1099715.0,
+        "foreign_streak_amount": -8115896.7,
+        "foreign_pct_of_volume": 94.85,
+        "foreign_pct_of_market": 0.4,
+        "trust_amount": 0.0,
+        "trust_pct_of_volume": 0.0,
+        "trust_pct_of_market": 0.0,
+        "vol_ratio": 19.67,
+        "close": 7.38,
+        "volume": 1159428.0,
+        "prev_volume": 10002.0
+      },
+      "reasons": {
+        "fomo": [
+          "券資比 0.0%(<5%)",
+          "外資賣超(1,099,715 股)"
+        ],
+        "real_rally": [
+          "券資比 0.0%(<5%,空方壓力低)",
+          "PBR 0.22(<2.0,評價未偏高)"
+        ],
+        "fake_rally": [
+          "外資賣超或中性(1,099,715 股)"
+        ],
+        "real_rally_loose": [],
+        "fake_rally_loose": []
+      },
+      "missing": []
+    },
+    {
+      "stock_id": "3051",
+      "stock_name": "力特",
+      "fomo_score": 20,
+      "is_real_rally": false,
+      "real_rally_score": 20,
+      "is_fake_rally": false,
+      "fake_rally_score": 0,
+      "is_conflict": false,
+      "is_real_rally_loose": false,
+      "real_rally_loose_score": 0,
+      "is_fake_rally_loose": false,
+      "fake_rally_loose_score": 30,
+      "is_conflict_loose": false,
+      "is_divergence": false,
+      "divergence_reason": "",
+      "foreign_note": "外資連買 1 天,總共 349 張,約 $836 萬,佔該股成交量 2.2%、佔全市場外資買超 0.5%,注意長線變化",
+      "trust_note": null,
+      "metrics": {
+        "pbr": 1.49,
+        "per": 12.04,
+        "margin_change_5d_pct": 12.63,
+        "short_margin_ratio": 6.58,
+        "foreign_net": 349061.0,
+        "foreign_consecutive_buy_days": 1,
+        "margin_consecutive_buy_days": 0,
+        "trust_net": 0.0,
+        "foreign_streak_days": 1,
+        "foreign_streak_direction": "buy",
+        "foreign_streak_shares": 349061.0,
+        "foreign_streak_amount": 8360010.95,
+        "foreign_pct_of_volume": 2.23,
+        "foreign_pct_of_market": 0.49,
+        "trust_amount": 0.0,
+        "trust_pct_of_volume": 0.0,
+        "trust_pct_of_market": 0.0,
+        "vol_ratio": 9.57,
+        "close": 23.95,
+        "volume": 15650955.0,
+        "prev_volume": 13967096.0
+      },
+      "reasons": {
+        "fomo": [
+          "融資5日增幅 12.6%(10~15%)"
+        ],
+        "real_rally": [
+          "PBR 1.49(<2.0,評價未偏高)"
+        ],
+        "fake_rally": [],
+        "real_rally_loose": [],
+        "fake_rally_loose": [
+          "融資5日增幅 12.6%(>10%,散戶追價明顯,寬鬆版)"
+        ]
+      },
+      "missing": []
+    },
+    {
+      "stock_id": "1314",
+      "stock_name": "中石化",
+      "fomo_score": 20,
+      "is_real_rally": false,
+      "real_rally_score": 30,
+      "is_fake_rally": false,
+      "fake_rally_score": 20,
+      "is_conflict": false,
+      "is_real_rally_loose": false,
+      "real_rally_loose_score": 0,
+      "is_fake_rally_loose": false,
+      "fake_rally_loose_score": 0,
+      "is_conflict_loose": false,
+      "is_divergence": false,
+      "divergence_reason": "",
+      "foreign_note": "外資連賣 1 天,總共 8,405 張,約 $6102 萬,佔該股成交量 22.9%、佔全市場外資賣超 3.0%,注意長線變化",
+      "trust_note": null,
+      "metrics": {
+        "pbr": 0.37,
+        "per": null,
+        "margin_change_5d_pct": 2.68,
+        "short_margin_ratio": 0.09,
+        "foreign_net": -8404795.0,
+        "foreign_consecutive_buy_days": 0,
+        "margin_consecutive_buy_days": 1,
+        "trust_net": 0.0,
+        "foreign_streak_days": 1,
+        "foreign_streak_direction": "sell",
+        "foreign_streak_shares": -8404795.0,
+        "foreign_streak_amount": -61018811.699999996,
+        "foreign_pct_of_volume": 22.94,
+        "foreign_pct_of_market": 3.04,
+        "trust_amount": 0.0,
+        "trust_pct_of_volume": 0.0,
+        "trust_pct_of_market": 0.0,
+        "vol_ratio": 2.68,
+        "close": 7.26,
+        "volume": 36636172.0,
+        "prev_volume": 7946121.0
+      },
+      "reasons": {
+        "fomo": [
+          "券資比 0.1%(<5%)",
+          "外資賣超(8,404,795 股)"
+        ],
+        "real_rally": [
+          "券資比 0.1%(<5%,空方壓力低)",
+          "PBR 0.37(<2.0,評價未偏高)"
+        ],
+        "fake_rally": [
+          "外資賣超或中性(8,404,795 股)"
+        ],
+        "real_rally_loose": [],
+        "fake_rally_loose": []
+      },
+      "missing": []
+    },
+    {
+      "stock_id": "3013",
+      "stock_name": "晟銘電",
+      "fomo_score": 20,
+      "is_real_rally": false,
+      "real_rally_score": 10,
+      "is_fake_rally": false,
+      "fake_rally_score": 0,
+      "is_conflict": false,
+      "is_real_rally_loose": false,
+      "real_rally_loose_score": 40,
+      "is_fake_rally_loose": false,
+      "fake_rally_loose_score": 20,
+      "is_conflict_loose": false,
+      "is_divergence": false,
+      "divergence_reason": "",
+      "foreign_note": "外資連買 2 天,總共 170 張,約 $1047 萬,佔該股成交量 2.7%、佔全市場外資買超 0.1%,注意長線變化",
+      "trust_note": null,
+      "metrics": {
+        "pbr": 2.26,
+        "per": 11.19,
+        "margin_change_5d_pct": 1.86,
+        "short_margin_ratio": 0.59,
+        "foreign_net": 49414.0,
+        "foreign_consecutive_buy_days": 2,
+        "margin_consecutive_buy_days": 1,
+        "trust_net": 0.0,
+        "foreign_streak_days": 2,
+        "foreign_streak_direction": "buy",
+        "foreign_streak_shares": 169816.0,
+        "foreign_streak_amount": 10470897.4,
+        "foreign_pct_of_volume": 2.74,
+        "foreign_pct_of_market": 0.07,
+        "trust_amount": 0.0,
+        "trust_pct_of_volume": 0.0,
+        "trust_pct_of_market": 0.0,
+        "vol_ratio": 1.73,
+        "close": 64.0,
+        "volume": 1803656.0,
+        "prev_volume": 429987.0
+      },
+      "reasons": {
+        "fomo": [
+          "PBR 2.26(1.5~2.5)",
+          "券資比 0.6%(<5%)"
+        ],
+        "real_rally": [
+          "券資比 0.6%(<5%,空方壓力低)"
+        ],
+        "fake_rally": [],
+        "real_rally_loose": [
+          "外資連續買超 2 天(≥2,寬鬆版)"
+        ],
+        "fake_rally_loose": [
+          "PBR 2.26(>2.0,評價偏高,寬鬆版)"
+        ]
+      },
+      "missing": []
+    },
+    {
+      "stock_id": "6579",
+      "stock_name": "研揚",
+      "fomo_score": 20,
+      "is_real_rally": false,
+      "real_rally_score": 50,
+      "is_fake_rally": false,
+      "fake_rally_score": 10,
+      "is_conflict": false,
+      "is_real_rally_loose": false,
+      "real_rally_loose_score": 40,
+      "is_fake_rally_loose": false,
+      "fake_rally_loose_score": 30,
+      "is_conflict_loose": false,
+      "is_divergence": false,
+      "divergence_reason": "",
+      "foreign_note": "外資連買 7 天,總共 388 張,約 $5539 萬,佔該股成交量 15.4%、佔全市場外資買超 0.1%,注意長線變化",
+      "trust_note": null,
+      "metrics": {
+        "pbr": 2.34,
+        "per": 17.22,
+        "margin_change_5d_pct": -6.06,
+        "short_margin_ratio": 0.34,
+        "foreign_net": 59368.0,
+        "foreign_consecutive_buy_days": 7,
+        "margin_consecutive_buy_days": 0,
+        "trust_net": 0.0,
+        "foreign_streak_days": 7,
+        "foreign_streak_direction": "buy",
+        "foreign_streak_shares": 388093.0,
+        "foreign_streak_amount": 55392666.0,
+        "foreign_pct_of_volume": 15.36,
+        "foreign_pct_of_market": 0.08,
+        "trust_amount": 0.0,
+        "trust_pct_of_volume": 0.0,
+        "trust_pct_of_market": 0.0,
+        "vol_ratio": 1.67,
+        "close": 146.0,
+        "volume": 386486.0,
+        "prev_volume": 515520.0
+      },
+      "reasons": {
+        "fomo": [
+          "PBR 2.34(1.5~2.5)",
+          "券資比 0.3%(<5%)"
+        ],
+        "real_rally": [
+          "外資連續買超 7 天(≥3)",
+          "券資比 0.3%(<5%,空方壓力低)"
+        ],
+        "fake_rally": [
+          "今日量縮(515,520 → 386,486)"
+        ],
+        "real_rally_loose": [
+          "外資連續買超 7 天(≥2,寬鬆版)"
+        ],
+        "fake_rally_loose": [
+          "PBR 2.34(>2.0,評價偏高,寬鬆版)",
+          "今日量縮(515,520 → 386,486)"
+        ]
+      },
+      "missing": []
+    },
+    {
+      "stock_id": "1760",
+      "stock_name": "寶齡富錦",
+      "fomo_score": 20,
+      "is_real_rally": false,
+      "real_rally_score": 10,
+      "is_fake_rally": false,
+      "fake_rally_score": 0,
+      "is_conflict": false,
+      "is_real_rally_loose": false,
+      "real_rally_loose_score": 0,
+      "is_fake_rally_loose": false,
+      "fake_rally_loose_score": 20,
+      "is_conflict_loose": false,
+      "is_divergence": false,
+      "divergence_reason": "",
+      "foreign_note": "外資連買 1 天,總共 42 張,約 $208 萬,佔該股成交量 13.2%、佔全市場外資買超 0.1%,注意長線變化",
+      "trust_note": null,
+      "metrics": {
+        "pbr": 2.21,
+        "per": 25.49,
+        "margin_change_5d_pct": -4.45,
+        "short_margin_ratio": 0.53,
+        "foreign_net": 42410.0,
+        "foreign_consecutive_buy_days": 1,
+        "margin_consecutive_buy_days": 0,
+        "trust_net": 0.0,
+        "foreign_streak_days": 1,
+        "foreign_streak_direction": "buy",
+        "foreign_streak_shares": 42410.0,
+        "foreign_streak_amount": 2075969.5000000002,
+        "foreign_pct_of_volume": 13.23,
+        "foreign_pct_of_market": 0.06,
+        "trust_amount": 0.0,
+        "trust_pct_of_volume": 0.0,
+        "trust_pct_of_market": 0.0,
+        "vol_ratio": 1.65,
+        "close": 48.95,
+        "volume": 320448.0,
+        "prev_volume": 164002.0
+      },
+      "reasons": {
+        "fomo": [
+          "PBR 2.21(1.5~2.5)",
+          "券資比 0.5%(<5%)"
+        ],
+        "real_rally": [
+          "券資比 0.5%(<5%,空方壓力低)"
+        ],
+        "fake_rally": [],
+        "real_rally_loose": [],
+        "fake_rally_loose": [
+          "PBR 2.21(>2.0,評價偏高,寬鬆版)"
+        ]
+      },
+      "missing": []
+    },
+    {
+      "stock_id": "6472",
+      "stock_name": "保瑞",
+      "fomo_score": 20,
+      "is_real_rally": false,
+      "real_rally_score": 50,
+      "is_fake_rally": false,
+      "fake_rally_score": 0,
+      "is_conflict": false,
+      "is_real_rally_loose": false,
+      "real_rally_loose_score": 40,
+      "is_fake_rally_loose": false,
+      "fake_rally_loose_score": 20,
+      "is_conflict_loose": false,
+      "is_divergence": false,
+      "divergence_reason": "",
+      "foreign_note": "外資連買 3 天,總共 394 張,約 $1.1 億,佔該股成交量 10.0%、佔全市場外資買超 0.2%,注意長線變化",
+      "trust_note": "此股投信買進 70 張,約 $2114 萬,佔該股成交量 4.6%、佔全市場投信買超 0.2%,注意可能是短打",
+      "metrics": {
+        "pbr": 2.44,
+        "per": 25.25,
+        "margin_change_5d_pct": -4.52,
+        "short_margin_ratio": 2.47,
+        "foreign_net": 153838.0,
+        "foreign_consecutive_buy_days": 3,
+        "margin_consecutive_buy_days": 0,
+        "trust_net": 70000.0,
+        "foreign_streak_days": 3,
+        "foreign_streak_direction": "buy",
+        "foreign_streak_shares": 393747.0,
+        "foreign_streak_amount": 113488680.0,
+        "foreign_pct_of_volume": 10.02,
+        "foreign_pct_of_market": 0.22,
+        "trust_amount": 21140000.0,
+        "trust_pct_of_volume": 4.56,
+        "trust_pct_of_market": 0.16,
+        "vol_ratio": 1.57,
+        "close": 302.0,
+        "volume": 1535059.0,
+        "prev_volume": 606126.0
+      },
+      "reasons": {
+        "fomo": [
+          "PBR 2.44(1.5~2.5)",
+          "券資比 2.5%(<5%)"
+        ],
+        "real_rally": [
+          "外資連續買超 3 天(≥3)",
+          "券資比 2.5%(<5%,空方壓力低)"
+        ],
+        "fake_rally": [],
+        "real_rally_loose": [
+          "外資連續買超 3 天(≥2,寬鬆版)"
+        ],
+        "fake_rally_loose": [
+          "PBR 2.44(>2.0,評價偏高,寬鬆版)"
+        ]
+      },
+      "missing": []
+    },
+    {
+      "stock_id": "1795",
+      "stock_name": "美時",
+      "fomo_score": 20,
+      "is_real_rally": false,
+      "real_rally_score": 50,
+      "is_fake_rally": false,
+      "fake_rally_score": 20,
+      "is_conflict": false,
+      "is_real_rally_loose": false,
+      "real_rally_loose_score": 20,
+      "is_fake_rally_loose": false,
+      "fake_rally_loose_score": 0,
+      "is_conflict_loose": false,
+      "is_divergence": false,
+      "divergence_reason": "",
+      "foreign_note": "外資連賣 1 天,總共 36 張,約 $419 萬,佔該股成交量 1.0%、佔全市場外資賣超 0.0%,注意長線變化",
+      "trust_note": null,
+      "metrics": {
+        "pbr": 1.25,
+        "per": 14.03,
+        "margin_change_5d_pct": 2.08,
+        "short_margin_ratio": 1.07,
+        "foreign_net": -35853.0,
+        "foreign_consecutive_buy_days": 0,
+        "margin_consecutive_buy_days": 3,
+        "trust_net": 0.0,
+        "foreign_streak_days": 1,
+        "foreign_streak_direction": "sell",
+        "foreign_streak_shares": -35853.0,
+        "foreign_streak_amount": -4194801.0,
+        "foreign_pct_of_volume": 1.04,
+        "foreign_pct_of_market": 0.01,
+        "trust_amount": 0.0,
+        "trust_pct_of_volume": 0.0,
+        "trust_pct_of_market": 0.0,
+        "vol_ratio": 1.5,
+        "close": 117.0,
+        "volume": 3455355.0,
+        "prev_volume": 1049197.0
+      },
+      "reasons": {
+        "fomo": [
+          "券資比 1.1%(<5%)",
+          "外資賣超(35,853 股)"
+        ],
+        "real_rally": [
+          "融資連續買超 3 天(≥3,散戶跟著進場)",
+          "券資比 1.1%(<5%,空方壓力低)",
+          "PBR 1.25(<2.0,評價未偏高)"
+        ],
+        "fake_rally": [
+          "外資賣超或中性(35,853 股)"
+        ],
+        "real_rally_loose": [
+          "融資連續買超 3 天(≥2,散戶跟著進場,寬鬆版)"
+        ],
+        "fake_rally_loose": []
+      },
+      "missing": []
+    },
+    {
+      "stock_id": "6024",
+      "stock_name": "群益期",
+      "fomo_score": 10,
+      "is_real_rally": false,
+      "real_rally_score": 30,
+      "is_fake_rally": false,
+      "fake_rally_score": 0,
+      "is_conflict": false,
+      "is_real_rally_loose": false,
+      "real_rally_loose_score": 40,
+      "is_fake_rally_loose": false,
+      "fake_rally_loose_score": 0,
+      "is_conflict_loose": false,
+      "is_divergence": false,
+      "divergence_reason": "",
+      "foreign_note": "外資連買 2 天,總共 238 張,約 $1356 萬,佔該股成交量 20.3%、佔全市場外資買超 0.3%,注意長線變化",
+      "trust_note": null,
+      "metrics": {
+        "pbr": 1.35,
+        "per": 7.98,
+        "margin_change_5d_pct": -18.64,
+        "short_margin_ratio": 0.0,
+        "foreign_net": 216427.0,
+        "foreign_consecutive_buy_days": 2,
+        "margin_consecutive_buy_days": 0,
+        "trust_net": 0.0,
+        "foreign_streak_days": 2,
+        "foreign_streak_direction": "buy",
+        "foreign_streak_shares": 238017.0,
+        "foreign_streak_amount": 13558438.4,
+        "foreign_pct_of_volume": 20.27,
+        "foreign_pct_of_market": 0.3,
+        "trust_amount": 0.0,
+        "trust_pct_of_volume": 0.0,
+        "trust_pct_of_market": 0.0,
+        "vol_ratio": 3.89,
+        "close": 57.2,
+        "volume": 1067984.0,
+        "prev_volume": 107377.0
+      },
+      "reasons": {
+        "fomo": [
+          "券資比 0.0%(<5%)"
+        ],
+        "real_rally": [
+          "券資比 0.0%(<5%,空方壓力低)",
+          "PBR 1.35(<2.0,評價未偏高)"
+        ],
+        "fake_rally": [],
+        "real_rally_loose": [
+          "外資連續買超 2 天(≥2,寬鬆版)"
+        ],
+        "fake_rally_loose": []
+      },
+      "missing": []
+    },
+    {
+      "stock_id": "4560",
+      "stock_name": "強信-KY",
+      "fomo_score": 10,
+      "is_real_rally": false,
+      "real_rally_score": 30,
+      "is_fake_rally": false,
+      "fake_rally_score": 0,
+      "is_conflict": false,
+      "is_real_rally_loose": false,
+      "real_rally_loose_score": 0,
+      "is_fake_rally_loose": false,
+      "fake_rally_loose_score": 0,
+      "is_conflict_loose": false,
+      "is_divergence": false,
+      "divergence_reason": "",
+      "foreign_note": "外資連買 1 天,總共 62 張,約 $176 萬,佔該股成交量 14.3%、佔全市場外資買超 0.1%,注意長線變化",
+      "trust_note": null,
+      "metrics": {
+        "pbr": 0.91,
+        "per": 8.95,
+        "margin_change_5d_pct": -51.64,
+        "short_margin_ratio": 0.0,
+        "foreign_net": 62000.0,
+        "foreign_consecutive_buy_days": 1,
+        "margin_consecutive_buy_days": 0,
+        "trust_net": 0.0,
+        "foreign_streak_days": 1,
+        "foreign_streak_direction": "buy",
+        "foreign_streak_shares": 62000.0,
+        "foreign_streak_amount": 1763900.0,
+        "foreign_pct_of_volume": 14.32,
+        "foreign_pct_of_market": 0.09,
+        "trust_amount": 0.0,
+        "trust_pct_of_volume": 0.0,
+        "trust_pct_of_market": 0.0,
+        "vol_ratio": 1.76,
+        "close": 28.45,
+        "volume": 433000.0,
+        "prev_volume": 216000.0
+      },
+      "reasons": {
+        "fomo": [
+          "券資比 0.0%(<5%)"
+        ],
+        "real_rally": [
+          "券資比 0.0%(<5%,空方壓力低)",
+          "PBR 0.91(<2.0,評價未偏高)"
+        ],
+        "fake_rally": [],
+        "real_rally_loose": [],
+        "fake_rally_loose": []
+      },
+      "missing": []
+    },
+    {
+      "stock_id": "5258",
+      "stock_name": "虹堡",
+      "fomo_score": 10,
+      "is_real_rally": false,
+      "real_rally_score": 30,
+      "is_fake_rally": false,
+      "fake_rally_score": 0,
+      "is_conflict": false,
+      "is_real_rally_loose": false,
+      "real_rally_loose_score": 40,
+      "is_fake_rally_loose": false,
+      "fake_rally_loose_score": 0,
+      "is_conflict_loose": false,
+      "is_divergence": false,
+      "divergence_reason": "",
+      "foreign_note": "外資連買 2 天,總共 145 張,約 $630 萬,佔該股成交量 10.7%、佔全市場外資買超 0.1%,注意長線變化",
+      "trust_note": null,
+      "metrics": {
+        "pbr": 1.04,
+        "per": 9.61,
+        "margin_change_5d_pct": -1.67,
+        "short_margin_ratio": 0.03,
+        "foreign_net": 63274.0,
+        "foreign_consecutive_buy_days": 2,
+        "margin_consecutive_buy_days": 0,
+        "trust_net": 0.0,
+        "foreign_streak_days": 2,
+        "foreign_streak_direction": "buy",
+        "foreign_streak_shares": 145223.0,
+        "foreign_streak_amount": 6303403.1,
+        "foreign_pct_of_volume": 10.71,
+        "foreign_pct_of_market": 0.09,
+        "trust_amount": 0.0,
+        "trust_pct_of_volume": 0.0,
+        "trust_pct_of_market": 0.0,
+        "vol_ratio": 1.76,
+        "close": 43.8,
+        "volume": 590607.0,
+        "prev_volume": 474387.0
+      },
+      "reasons": {
+        "fomo": [
+          "券資比 0.0%(<5%)"
+        ],
+        "real_rally": [
+          "券資比 0.0%(<5%,空方壓力低)",
+          "PBR 1.04(<2.0,評價未偏高)"
+        ],
+        "fake_rally": [],
+        "real_rally_loose": [
+          "外資連續買超 2 天(≥2,寬鬆版)"
+        ],
+        "fake_rally_loose": []
+      },
+      "missing": []
+    }
+  ]
+}
