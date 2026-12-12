@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-11",
+  "market": "twse-listed-common",
+  "params": {
+    "ma_window": 20,
+    "ma_shift": 1,
+    "vol_ratio_threshold": 1.5,
+    "min_volume_lots": 10,
+    "max_volume_lots_exclusive": 300,
+    "condition": "vol_ratio > 1.5 且 close > open 且 10 張 <= 成交量 < 300 張(跟爆量掃描同公式,鎖定爆量掃描量下限濾掉的薄股票)"
+  },
+  "universe": 1089,
+  "evaluated": 1059,
+  "count": 9,
+  "rows": [
+    {
+      "stock_id": "5007",
+      "stock_name": "三星",
+      "vol_ratio": 2.28,
+      "change_pct": 0.0,
+      "close": 56.0,
+      "volume": 221124,
+      "ma20_volume": 96892,
+      "ma_state": "mixed"
+    },
+    {
+      "stock_id": "1623",
+      "stock_name": "大東電",
+      "vol_ratio": 2.27,
+      "change_pct": 0.89,
+      "close": 170.0,
+      "volume": 295816,
+      "ma20_volume": 130562,
+      "ma_state": "bull"
+    },
+    {
+      "stock_id": "2109",
+      "stock_name": "華豐",
+      "vol_ratio": 2.24,
+      "change_pct": 1.07,
+      "close": 14.15,
+      "volume": 243316,
+      "ma20_volume": 108571,
+      "ma_state": "bull"
+    },
+    {
+      "stock_id": "6464",
+      "stock_name": "台數科",
+      "vol_ratio": 2.1,
+      "change_pct": 1.33,
+      "close": 76.0,
+      "volume": 53800,
+      "ma20_volume": 25619,
+      "ma_state": "mixed"
+    },
+    {
+      "stock_id": "2433",
+      "stock_name": "互盛電",
+      "vol_ratio": 1.86,
+      "change_pct": 0.0,
+      "close": 38.2,
+      "volume": 58314,
+      "ma20_volume": 31363,
+      "ma_state": "mixed"
+    },
+    {
+      "stock_id": "9937",
+      "stock_name": "全國",
+      "vol_ratio": 1.84,
+      "change_pct": 0.0,
+      "close": 52.6,
+      "volume": 105142,
+      "ma20_volume": 57080,
+      "ma_state": "bear"
+    },
+    {
+      "stock_id": "9931",
+      "stock_name": "欣高",
+      "vol_ratio": 1.61,
+      "change_pct": 0.0,
+      "close": 35.1,
+      "volume": 62592,
+      "ma20_volume": 38829,
+      "ma_state": "mixed"
+    },
+    {
+      "stock_id": "1731",
+      "stock_name": "美吾華",
+      "vol_ratio": 1.6,
+      "change_pct": 0.0,
+      "close": 21.5,
+      "volume": 276601,
+      "ma20_volume": 172657,
+      "ma_state": "mixed"
+    },
+    {
+      "stock_id": "1474",
+      "stock_name": "弘裕",
+      "vol_ratio": 1.58,
+      "change_pct": -1.03,
+      "close": 9.6,
+      "volume": 93133,
+      "ma20_volume": 58856,
+      "ma_state": "mixed"
+    }
+  ],
+  "generated_at": "2026-12-12T01:26:53Z"
+}
