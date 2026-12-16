@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-15",
+  "market": "twse-listed-common",
+  "params": {
+    "ma_window": 20,
+    "ma_shift": 1,
+    "vol_ratio_threshold": 1.5,
+    "min_volume_lots": 10,
+    "max_volume_lots_exclusive": 300,
+    "condition": "vol_ratio > 1.5 且 close > open 且 10 張 <= 成交量 < 300 張(跟爆量掃描同公式,鎖定爆量掃描量下限濾掉的薄股票)"
+  },
+  "universe": 1080,
+  "evaluated": 1051,
+  "count": 5,
+  "rows": [
+    {
+      "stock_id": "6581",
+      "stock_name": "鋼聯",
+      "vol_ratio": 2.03,
+      "change_pct": 0.93,
+      "close": 109.0,
+      "volume": 58001,
+      "ma20_volume": 28607,
+      "ma_state": "bull"
+    },
+    {
+      "stock_id": "2433",
+      "stock_name": "互盛電",
+      "vol_ratio": 2.0,
+      "change_pct": -0.39,
+      "close": 38.0,
+      "volume": 61453,
+      "ma20_volume": 30738,
+      "ma_state": "bear"
+    },
+    {
+      "stock_id": "7867",
+      "stock_name": "特力屋",
+      "vol_ratio": 1.82,
+      "change_pct": 0.56,
+      "close": 44.65,
+      "volume": 260340,
+      "ma20_volume": 142844,
+      "ma_state": "bull"
+    },
+    {
+      "stock_id": "2945",
+      "stock_name": "三商家購",
+      "vol_ratio": 1.56,
+      "change_pct": 0.0,
+      "close": 34.75,
+      "volume": 29672,
+      "ma20_volume": 19079,
+      "ma_state": "bear"
+    },
+    {
+      "stock_id": "8908",
+      "stock_name": "欣雄",
+      "vol_ratio": 1.54,
+      "change_pct": 0.39,
+      "close": 38.7,
+      "volume": 79135,
+      "ma20_volume": 51264,
+      "ma_state": "mixed"
+    }
+  ],
+  "generated_at": "2026-12-16T03:40:56Z"
+}
